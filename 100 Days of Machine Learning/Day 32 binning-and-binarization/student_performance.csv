@@ -1,0 +1,501 @@
+Student_ID,Age,Study_Hours,Attendance,Marks,Sleep_Hours,Previous_Score,Extracurricular,Result
+1,23,4.2,84.4,58.3,6.7,52.5,No,Needs Improvement
+2,20,8.2,77.4,56.2,5.8,37.2,No,Needs Improvement
+3,24,7.5,60.2,63.8,6.9,100.0,No,Needs Improvement
+4,21,2.7,95.1,81.4,8.7,37.1,Yes,Needs Improvement
+5,23,2.9,47.5,45.3,6.9,100.0,No,Needs Improvement
+6,19,2.2,51.0,67.2,6.6,56.8,No,Needs Improvement
+7,23,1.3,66.5,49.0,7.5,60.6,No,Needs Improvement
+8,24,3.7,51.8,53.9,6.2,50.6,No,Needs Improvement
+9,21,7.4,97.6,73.4,8.0,75.3,No,Needs Improvement
+10,20,0.7,88.9,47.2,7.6,37.5,No,Needs Improvement
+11,24,6.2,59.2,76.0,7.0,30.7,No,Needs Improvement
+12,24,6.0,77.4,44.7,7.2,89.4,Yes,Needs Improvement
+13,19,5.6,99.0,75.0,9.5,48.3,No,Needs Improvement
+14,22,6.0,93.6,41.8,8.1,74.7,Yes,Needs Improvement
+15,21,2.3,78.0,55.7,9.6,43.5,No,Needs Improvement
+16,18,6.0,94.7,93.4,7.6,74.0,No,Pass
+17,24,3.4,99.4,90.6,5.2,90.6,Yes,Pass
+18,22,0.5,85.9,58.8,6.7,53.0,No,Needs Improvement
+19,18,4.6,48.6,70.8,5.0,29.1,No,Needs Improvement
+20,21,2.8,67.1,83.1,7.6,90.7,Yes,Needs Improvement
+21,17,7.2,91.1,75.2,7.9,77.7,No,Pass
+22,22,3.9,57.7,60.9,5.9,53.9,No,Needs Improvement
+23,25,4.6,90.7,53.8,6.2,58.3,No,Needs Improvement
+24,17,5.3,51.6,78.0,7.2,43.1,Yes,Needs Improvement
+25,19,4.0,47.6,82.0,5.6,86.1,Yes,Needs Improvement
+26,23,4.3,66.1,90.7,5.5,52.9,Yes,Needs Improvement
+27,20,6.2,47.0,39.7,8.5,37.9,No,Needs Improvement
+28,25,2.4,97.6,46.2,7.1,65.6,No,Needs Improvement
+29,19,3.1,90.4,82.4,6.3,47.4,No,Needs Improvement
+30,21,2.6,89.0,41.7,5.0,44.5,Yes,Needs Improvement
+31,19,7.4,79.6,83.6,8.0,54.7,No,Needs Improvement
+32,23,3.1,56.9,61.8,6.2,63.5,Yes,Needs Improvement
+33,21,4.2,73.5,57.2,9.2,38.5,Yes,Needs Improvement
+34,25,3.3,77.9,68.1,8.0,85.5,No,Needs Improvement
+35,23,3.9,73.9,44.8,6.0,73.5,No,Needs Improvement
+36,18,3.0,59.3,77.4,6.1,55.8,No,Needs Improvement
+37,20,5.4,73.3,90.3,9.1,46.6,No,Pass
+38,25,2.4,72.0,78.1,6.9,60.5,No,Needs Improvement
+39,18,1.8,99.8,61.3,6.4,77.3,No,Needs Improvement
+40,25,3.4,94.4,41.9,7.0,74.7,No,Needs Improvement
+41,21,2.9,70.5,42.5,6.4,80.0,No,Needs Improvement
+42,18,1.8,79.3,45.1,7.3,53.8,No,Needs Improvement
+43,20,3.9,86.1,64.8,6.9,12.3,No,Needs Improvement
+44,23,1.2,46.9,66.7,8.1,83.2,Yes,Needs Improvement
+45,24,8.0,94.2,78.0,6.5,59.2,No,Needs Improvement
+46,19,1.5,92.3,38.1,5.9,73.3,Yes,Needs Improvement
+47,17,3.2,70.2,84.7,6.6,90.4,No,Pass
+48,20,3.7,66.5,75.4,6.6,100.0,No,Pass
+49,18,7.9,60.0,60.1,6.9,51.0,Yes,Needs Improvement
+50,24,1.0,71.2,47.2,7.8,64.3,Yes,Needs Improvement
+51,20,4.8,47.4,83.7,7.7,85.2,No,Needs Improvement
+52,18,6.6,91.9,60.5,8.4,47.6,No,Needs Improvement
+53,22,3.9,46.9,64.7,6.0,52.1,Yes,Needs Improvement
+54,22,2.2,63.1,70.8,7.5,52.0,No,Needs Improvement
+55,20,4.3,96.2,51.3,7.9,61.5,No,Needs Improvement
+56,22,7.6,85.4,60.8,6.2,58.3,No,Needs Improvement
+57,18,3.3,60.5,78.0,6.8,51.9,No,Needs Improvement
+58,18,7.4,58.9,76.5,4.9,45.6,No,Needs Improvement
+59,20,5.0,45.3,76.6,8.1,75.8,Yes,Needs Improvement
+60,24,7.0,83.3,47.7,6.7,84.7,No,Needs Improvement
+61,23,4.9,47.7,61.5,8.0,87.2,No,Needs Improvement
+62,25,3.5,74.3,59.1,7.2,53.8,Yes,Needs Improvement
+63,24,7.8,97.9,71.4,6.8,76.5,Yes,Pass
+64,21,5.0,51.0,70.0,5.1,66.0,Yes,Needs Improvement
+65,18,4.8,94.2,67.3,5.3,52.3,No,Needs Improvement
+66,21,6.1,99.5,100.0,3.9,74.5,No,Pass
+67,24,6.3,48.4,60.6,6.3,51.5,No,Needs Improvement
+68,25,6.1,93.6,58.9,9.7,55.6,No,Needs Improvement
+69,25,1.8,73.4,47.6,5.5,38.6,No,Needs Improvement
+70,17,3.2,94.9,41.9,3.8,54.1,Yes,Needs Improvement
+71,25,3.2,76.4,46.7,8.2,66.3,Yes,Needs Improvement
+72,23,2.9,81.4,54.2,9.8,88.7,Yes,Needs Improvement
+73,25,2.8,74.9,84.7,7.4,56.0,Yes,Needs Improvement
+74,24,3.2,92.5,65.6,7.3,44.4,No,Needs Improvement
+75,17,5.2,85.4,67.9,6.6,87.5,No,Needs Improvement
+76,24,5.5,73.7,63.6,4.8,53.4,Yes,Needs Improvement
+77,24,4.5,92.7,70.5,5.3,32.3,No,Needs Improvement
+78,19,3.6,58.5,86.0,6.6,64.3,No,Pass
+79,17,7.1,53.7,35.1,6.4,56.5,Yes,Needs Improvement
+80,24,4.3,53.8,83.3,6.9,100.0,Yes,Pass
+81,19,6.4,63.4,27.3,8.0,70.1,No,Needs Improvement
+82,19,3.4,58.1,65.4,6.3,59.5,Yes,Needs Improvement
+83,17,5.3,96.2,97.9,8.0,46.3,No,Pass
+84,21,7.2,50.8,75.2,6.3,67.6,Yes,Pass
+85,23,0.5,83.4,70.6,8.2,86.8,Yes,Needs Improvement
+86,25,3.2,55.4,95.0,7.1,67.3,No,Needs Improvement
+87,23,5.7,93.5,54.5,6.5,47.6,No,Needs Improvement
+88,25,6.9,97.9,71.5,7.1,71.2,Yes,Needs Improvement
+89,24,4.9,70.6,73.7,6.6,61.2,Yes,Needs Improvement
+90,18,4.6,93.3,57.2,7.1,69.6,Yes,Pass
+91,17,7.7,45.3,58.5,7.9,56.0,Yes,Needs Improvement
+92,23,7.0,90.1,56.8,6.9,55.6,Yes,Needs Improvement
+93,23,2.8,57.6,66.3,6.6,54.9,No,Needs Improvement
+94,24,4.7,95.0,73.2,5.7,78.0,Yes,Needs Improvement
+95,21,5.2,45.1,66.8,7.7,55.7,Yes,Needs Improvement
+96,19,7.9,75.6,75.6,7.4,54.2,No,Pass
+97,24,6.2,86.6,35.5,5.6,46.0,Yes,Needs Improvement
+98,22,4.3,59.2,61.7,8.0,69.7,Yes,Needs Improvement
+99,19,4.9,55.6,49.6,5.6,67.3,Yes,Needs Improvement
+100,17,0.7,49.6,69.5,8.2,54.4,No,Needs Improvement
+101,19,6.4,63.0,69.3,7.8,49.9,Yes,Needs Improvement
+102,21,5.8,75.8,63.3,7.5,93.9,No,Needs Improvement
+103,19,6.9,51.4,72.7,6.5,30.0,No,Needs Improvement
+104,17,4.2,65.7,80.0,7.7,70.4,Yes,Needs Improvement
+105,21,4.8,45.5,64.1,8.3,84.0,No,Needs Improvement
+106,23,3.5,90.0,49.2,7.7,5.0,Yes,Needs Improvement
+107,23,2.2,52.1,41.3,6.2,75.5,Yes,Needs Improvement
+108,25,3.3,60.6,65.5,7.3,58.3,No,Needs Improvement
+109,19,0.9,46.0,68.6,8.4,66.4,No,Needs Improvement
+110,23,6.3,68.8,50.5,9.6,56.5,No,Needs Improvement
+111,17,0.5,91.2,75.9,6.8,80.3,Yes,Needs Improvement
+112,20,8.6,66.6,58.1,8.0,68.2,No,Needs Improvement
+113,20,1.0,54.9,40.2,8.4,64.2,No,Needs Improvement
+114,21,7.5,86.5,83.8,6.0,46.7,Yes,Needs Improvement
+115,23,2.7,88.4,82.2,9.1,94.0,Yes,Needs Improvement
+116,23,5.6,54.6,34.8,5.7,62.2,Yes,Needs Improvement
+117,20,3.0,87.4,56.6,8.0,100.0,Yes,Needs Improvement
+118,23,7.8,97.1,56.0,7.4,94.8,No,Pass
+119,19,4.6,54.2,89.6,7.1,31.8,Yes,Needs Improvement
+120,22,6.6,87.4,63.5,10.0,50.9,No,Needs Improvement
+121,18,4.7,84.0,42.6,6.6,44.4,Yes,Needs Improvement
+122,25,5.2,71.0,78.2,6.6,61.2,No,Pass
+123,21,5.7,48.2,46.5,8.6,65.2,Yes,Needs Improvement
+124,22,3.4,49.1,61.1,7.9,65.9,Yes,Needs Improvement
+125,20,1.9,91.9,53.5,8.5,79.9,Yes,Needs Improvement
+126,23,1.9,99.5,56.6,7.1,87.4,Yes,Pass
+127,25,4.6,82.2,79.1,7.4,78.4,No,Pass
+128,23,3.5,69.5,87.8,9.3,52.5,No,Needs Improvement
+129,17,0.5,80.6,45.9,6.0,48.7,No,Needs Improvement
+130,17,5.5,77.7,74.4,6.9,62.0,Yes,Needs Improvement
+131,25,2.1,66.1,54.0,8.0,69.2,Yes,Needs Improvement
+132,25,2.2,48.6,54.5,6.8,58.9,Yes,Needs Improvement
+133,20,4.4,90.2,72.4,6.3,39.1,No,Needs Improvement
+134,25,2.7,65.5,49.6,7.7,73.6,No,Needs Improvement
+135,19,4.7,90.0,72.1,8.6,55.3,No,Needs Improvement
+136,23,8.4,58.9,76.0,6.8,54.8,Yes,Needs Improvement
+137,22,3.7,45.1,58.5,6.8,61.1,No,Needs Improvement
+138,24,2.4,53.7,84.9,6.2,57.9,No,Needs Improvement
+139,25,4.9,70.8,45.9,6.6,55.8,No,Needs Improvement
+140,21,2.9,96.9,85.2,8.3,40.2,No,Needs Improvement
+141,17,4.5,50.6,35.8,7.1,60.1,No,Needs Improvement
+142,19,5.1,92.0,100.0,6.0,74.0,No,Pass
+143,24,4.4,74.0,58.9,7.3,66.5,Yes,Needs Improvement
+144,22,4.6,90.4,47.6,8.3,78.1,No,Needs Improvement
+145,24,4.9,61.4,61.5,6.3,49.6,Yes,Needs Improvement
+146,25,7.7,91.2,49.3,5.4,40.3,No,Needs Improvement
+147,20,4.0,87.5,70.8,9.6,57.8,Yes,Needs Improvement
+148,17,4.8,57.7,85.5,5.3,51.6,No,Needs Improvement
+149,17,6.2,52.2,50.1,6.6,53.3,No,Needs Improvement
+150,20,5.4,92.7,73.7,7.3,65.6,No,Needs Improvement
+151,23,3.8,98.0,42.0,6.7,53.4,No,Needs Improvement
+152,18,6.3,46.7,80.5,6.9,40.7,No,Needs Improvement
+153,19,2.8,85.2,71.2,7.7,52.5,No,Needs Improvement
+154,17,4.0,95.0,81.1,4.1,67.8,No,Needs Improvement
+155,21,3.0,92.2,63.2,5.5,73.4,No,Needs Improvement
+156,17,5.7,98.0,58.5,7.1,73.2,Yes,Needs Improvement
+157,24,6.9,86.8,77.2,6.5,69.2,No,Needs Improvement
+158,17,4.9,69.3,45.4,7.2,59.1,No,Needs Improvement
+159,17,4.7,62.2,38.9,7.3,68.9,No,Needs Improvement
+160,18,2.7,62.6,64.9,4.5,61.3,Yes,Needs Improvement
+161,18,3.1,84.8,59.2,8.5,63.9,Yes,Needs Improvement
+162,22,2.1,86.0,73.3,6.4,46.0,No,Needs Improvement
+163,23,0.5,56.0,81.4,6.0,62.7,Yes,Needs Improvement
+164,21,3.7,92.7,73.0,7.3,68.4,No,Needs Improvement
+165,17,3.9,84.3,80.2,7.1,67.8,No,Pass
+166,17,8.8,76.0,69.8,8.4,40.1,Yes,Needs Improvement
+167,19,7.6,70.9,72.4,7.3,63.6,No,Pass
+168,18,5.6,74.9,63.3,8.4,37.5,No,Needs Improvement
+169,21,8.7,53.8,72.0,5.9,65.0,No,Needs Improvement
+170,22,7.3,56.2,67.5,7.2,50.1,No,Needs Improvement
+171,23,0.5,50.0,69.9,5.7,91.0,Yes,Needs Improvement
+172,20,6.6,53.5,62.5,7.1,64.0,No,Needs Improvement
+173,23,5.9,70.0,77.1,6.9,75.6,Yes,Needs Improvement
+174,24,3.9,74.2,54.3,6.8,97.9,No,Needs Improvement
+175,17,1.7,46.0,64.7,6.8,48.1,No,Needs Improvement
+176,22,5.7,88.8,84.7,7.9,69.4,Yes,Pass
+177,24,0.5,61.2,50.8,5.1,41.8,No,Needs Improvement
+178,21,4.5,95.2,32.6,5.9,67.9,No,Needs Improvement
+179,20,3.3,98.2,70.5,7.0,92.0,Yes,Pass
+180,18,2.0,55.2,61.1,5.6,51.3,No,Needs Improvement
+181,22,6.9,70.4,80.2,7.1,46.9,Yes,Pass
+182,22,4.4,45.1,63.0,6.9,60.5,Yes,Needs Improvement
+183,17,4.8,77.9,55.9,5.3,96.8,No,Needs Improvement
+184,25,6.3,78.4,63.9,5.3,75.1,No,Needs Improvement
+185,22,4.5,58.6,81.4,3.9,46.6,No,Needs Improvement
+186,19,5.4,75.7,73.6,5.5,86.7,No,Pass
+187,20,6.1,57.4,28.5,7.0,33.9,No,Needs Improvement
+188,20,5.6,53.8,67.8,7.2,98.3,No,Pass
+189,19,5.1,80.8,68.5,7.2,76.6,Yes,Pass
+190,19,8.1,62.9,64.7,6.1,92.0,Yes,Pass
+191,19,7.0,77.5,55.8,7.0,34.0,Yes,Needs Improvement
+192,20,4.3,68.8,82.9,7.5,64.9,Yes,Pass
+193,23,2.7,99.1,83.7,5.5,59.7,No,Pass
+194,20,5.8,53.2,32.0,7.1,44.9,Yes,Needs Improvement
+195,25,4.9,70.6,53.0,7.8,40.0,Yes,Needs Improvement
+196,17,7.9,82.4,62.8,6.4,70.6,Yes,Needs Improvement
+197,24,6.5,66.8,79.2,8.3,72.2,No,Pass
+198,23,6.0,98.6,65.5,6.4,84.1,No,Pass
+199,18,4.5,84.7,54.7,6.0,53.4,No,Needs Improvement
+200,24,2.7,81.1,75.6,7.7,59.6,No,Needs Improvement
+201,17,4.1,86.6,61.8,9.4,38.5,No,Needs Improvement
+202,25,5.5,97.4,63.2,7.1,88.2,No,Needs Improvement
+203,25,1.0,94.9,64.6,7.8,63.2,Yes,Needs Improvement
+204,18,7.0,84.8,73.6,6.4,74.3,No,Pass
+205,23,8.6,86.2,60.4,5.5,74.9,No,Pass
+206,19,0.6,53.0,75.3,7.2,86.8,No,Needs Improvement
+207,23,1.7,50.7,63.9,7.4,47.9,No,Needs Improvement
+208,25,5.0,76.4,49.0,6.6,73.9,No,Needs Improvement
+209,20,3.3,46.0,64.4,7.8,61.6,No,Needs Improvement
+210,17,5.0,71.5,49.8,6.2,97.8,No,Needs Improvement
+211,18,4.4,56.6,65.6,5.9,47.8,Yes,Needs Improvement
+212,17,2.5,64.0,77.4,8.3,81.9,No,Needs Improvement
+213,21,7.1,87.7,48.9,8.3,68.0,No,Needs Improvement
+214,21,5.4,96.8,70.5,6.2,67.1,No,Needs Improvement
+215,23,3.4,49.0,52.6,9.1,62.9,No,Needs Improvement
+216,25,7.5,74.4,68.0,6.7,84.9,Yes,Pass
+217,25,3.5,93.5,77.9,7.1,66.5,No,Needs Improvement
+218,19,2.0,49.5,33.1,6.9,36.1,Yes,Needs Improvement
+219,19,4.9,90.3,48.3,7.6,82.7,No,Needs Improvement
+220,19,5.2,64.7,59.5,7.3,79.6,No,Needs Improvement
+221,20,5.6,62.7,69.7,7.3,72.0,No,Needs Improvement
+222,24,5.9,98.8,62.5,5.8,42.8,Yes,Needs Improvement
+223,22,5.5,56.0,64.3,5.0,45.5,No,Needs Improvement
+224,24,5.5,83.1,95.6,8.4,30.1,Yes,Needs Improvement
+225,17,3.4,90.2,46.8,6.3,69.8,No,Needs Improvement
+226,24,3.1,47.3,82.0,6.9,39.1,No,Needs Improvement
+227,20,6.0,81.9,59.8,7.4,32.8,No,Needs Improvement
+228,17,5.0,97.3,73.2,9.0,83.7,No,Needs Improvement
+229,24,6.1,51.8,96.9,7.2,75.1,No,Pass
+230,20,1.1,94.3,75.3,6.5,56.3,Yes,Needs Improvement
+231,22,3.5,77.7,70.6,6.4,59.7,Yes,Needs Improvement
+232,24,8.3,78.9,89.0,7.0,21.1,No,Pass
+233,20,5.6,78.7,81.9,5.9,77.6,No,Pass
+234,19,5.1,61.4,53.0,7.0,50.2,No,Needs Improvement
+235,25,5.9,96.4,69.4,6.9,67.6,Yes,Needs Improvement
+236,19,8.9,97.1,39.2,9.0,19.7,No,Needs Improvement
+237,25,8.5,79.4,56.9,6.9,78.6,No,Pass
+238,18,1.3,88.1,69.7,4.7,49.2,No,Needs Improvement
+239,18,2.1,78.7,56.0,10.0,38.6,Yes,Needs Improvement
+240,18,1.3,71.6,69.1,8.1,56.2,Yes,Needs Improvement
+241,22,3.0,81.3,64.8,9.5,51.9,No,Needs Improvement
+242,19,4.6,75.4,73.0,5.6,80.3,No,Needs Improvement
+243,25,5.0,77.9,58.6,6.7,54.9,Yes,Needs Improvement
+244,20,1.4,88.1,50.9,7.8,85.2,No,Needs Improvement
+245,17,0.8,71.4,87.2,7.6,67.6,No,Needs Improvement
+246,20,3.0,47.2,57.6,7.4,77.2,No,Needs Improvement
+247,17,6.3,54.0,74.9,4.4,62.0,No,Needs Improvement
+248,21,6.7,69.1,86.5,4.9,83.6,Yes,Pass
+249,20,7.9,84.9,67.4,8.8,42.4,Yes,Needs Improvement
+250,24,4.4,77.6,52.2,9.0,63.9,No,Needs Improvement
+251,24,6.2,80.8,62.3,6.9,55.3,Yes,Needs Improvement
+252,23,6.5,71.4,80.3,8.7,85.7,Yes,Pass
+253,19,3.5,78.9,68.1,5.8,87.5,Yes,Needs Improvement
+254,17,5.3,63.1,46.9,6.0,62.0,Yes,Needs Improvement
+255,17,5.8,70.9,73.9,5.7,40.0,Yes,Needs Improvement
+256,19,2.7,85.9,76.5,6.0,69.3,Yes,Needs Improvement
+257,22,7.8,93.0,59.7,7.9,33.7,Yes,Needs Improvement
+258,23,4.4,68.9,74.2,6.0,89.6,Yes,Pass
+259,22,4.7,47.4,68.7,9.7,54.0,No,Needs Improvement
+260,22,2.6,53.9,62.0,7.6,61.5,No,Needs Improvement
+261,22,2.9,46.1,45.6,8.3,50.4,No,Needs Improvement
+262,19,0.5,80.9,81.2,7.6,46.7,Yes,Needs Improvement
+263,22,4.6,63.3,76.4,8.5,74.5,Yes,Pass
+264,24,9.5,74.8,73.8,6.0,59.3,No,Pass
+265,18,2.5,72.1,88.2,8.7,62.7,No,Needs Improvement
+266,21,10.5,49.5,79.2,7.2,44.9,No,Pass
+267,17,7.3,67.2,75.3,8.5,76.6,Yes,Pass
+268,17,3.6,57.1,31.8,5.3,78.3,No,Needs Improvement
+269,21,4.6,68.0,83.0,7.2,58.4,Yes,Pass
+270,19,4.2,56.2,66.2,7.2,83.6,No,Needs Improvement
+271,20,7.9,91.2,69.7,6.3,60.2,No,Needs Improvement
+272,19,5.5,54.6,69.8,7.4,75.3,No,Needs Improvement
+273,17,6.9,97.8,76.6,8.8,34.4,Yes,Needs Improvement
+274,17,5.2,67.9,81.8,6.2,68.0,Yes,Needs Improvement
+275,21,4.3,91.5,74.5,8.2,57.4,No,Needs Improvement
+276,22,5.2,79.6,72.1,5.6,64.6,Yes,Needs Improvement
+277,19,3.7,85.4,68.5,9.5,63.9,Yes,Needs Improvement
+278,25,1.6,87.2,14.7,7.9,64.1,Yes,Needs Improvement
+279,21,6.1,72.8,60.7,9.1,72.5,No,Needs Improvement
+280,24,1.5,74.9,50.9,7.8,52.4,Yes,Needs Improvement
+281,17,4.0,73.3,83.2,7.5,71.7,No,Needs Improvement
+282,21,3.6,77.3,74.3,8.0,83.0,No,Needs Improvement
+283,19,5.8,46.6,58.1,6.8,38.0,No,Needs Improvement
+284,17,7.6,66.8,59.6,5.1,48.7,No,Needs Improvement
+285,20,6.9,78.3,59.1,7.5,49.4,No,Needs Improvement
+286,21,5.8,77.9,58.8,6.1,43.4,Yes,Needs Improvement
+287,23,3.2,88.6,43.3,5.7,53.9,Yes,Needs Improvement
+288,17,4.1,81.0,40.1,7.8,79.6,Yes,Needs Improvement
+289,19,3.8,99.6,65.4,6.7,86.6,No,Pass
+290,18,3.6,60.6,81.1,8.2,63.8,Yes,Needs Improvement
+291,25,3.7,64.8,56.9,6.1,56.5,Yes,Needs Improvement
+292,22,3.6,66.1,69.6,6.4,75.6,Yes,Needs Improvement
+293,19,3.6,70.6,76.0,8.4,21.8,No,Needs Improvement
+294,24,6.4,91.0,50.1,7.3,44.1,Yes,Needs Improvement
+295,24,2.4,58.0,64.7,5.2,22.5,Yes,Needs Improvement
+296,18,3.0,87.7,55.0,7.3,43.9,Yes,Needs Improvement
+297,22,1.3,67.3,89.1,8.8,49.0,No,Needs Improvement
+298,23,7.3,78.1,88.4,6.4,87.1,No,Pass
+299,18,2.9,79.8,50.1,7.7,15.1,Yes,Needs Improvement
+300,18,5.8,65.5,70.8,6.0,54.9,Yes,Needs Improvement
+301,17,5.5,73.2,81.0,6.8,72.5,Yes,Needs Improvement
+302,24,7.1,67.7,77.7,8.3,69.0,Yes,Needs Improvement
+303,17,4.1,48.8,66.2,7.3,86.8,No,Needs Improvement
+304,25,2.6,69.0,84.6,8.5,64.7,No,Needs Improvement
+305,22,1.4,50.4,51.4,7.5,68.4,No,Needs Improvement
+306,23,0.5,67.3,60.5,9.7,30.7,No,Needs Improvement
+307,23,4.8,77.6,51.8,5.1,45.2,Yes,Needs Improvement
+308,19,6.1,76.9,76.7,6.7,31.7,No,Needs Improvement
+309,18,5.4,81.4,56.3,5.7,71.7,No,Needs Improvement
+310,25,1.4,50.2,62.4,5.8,67.9,Yes,Needs Improvement
+311,24,6.6,80.9,74.3,5.8,67.3,No,Needs Improvement
+312,23,3.1,62.2,75.5,7.2,47.0,Yes,Needs Improvement
+313,25,2.7,66.9,51.4,7.3,45.5,Yes,Needs Improvement
+314,20,3.1,92.2,80.8,7.5,65.6,Yes,Needs Improvement
+315,20,4.7,45.5,71.8,5.7,50.6,Yes,Needs Improvement
+316,17,1.5,77.4,48.8,6.6,44.7,No,Needs Improvement
+317,24,4.4,77.9,45.1,5.8,53.4,No,Needs Improvement
+318,19,5.4,66.8,64.8,8.1,50.8,No,Needs Improvement
+319,23,6.7,58.0,77.8,6.0,47.3,No,Needs Improvement
+320,18,4.9,57.9,78.1,6.7,41.2,No,Needs Improvement
+321,18,1.8,93.6,70.3,7.7,69.6,Yes,Needs Improvement
+322,23,4.8,69.3,65.7,6.3,88.5,No,Needs Improvement
+323,22,2.4,63.2,72.7,7.8,61.3,Yes,Needs Improvement
+324,19,2.3,69.7,52.2,8.9,65.8,No,Needs Improvement
+325,25,1.8,81.8,90.3,7.2,71.1,No,Pass
+326,22,0.7,53.0,90.1,8.1,68.2,Yes,Needs Improvement
+327,22,3.4,69.7,71.4,4.5,47.6,No,Needs Improvement
+328,17,6.8,77.3,68.0,6.5,91.2,No,Pass
+329,20,9.0,97.2,58.8,7.2,49.1,No,Needs Improvement
+330,22,3.4,58.9,72.9,5.7,73.0,Yes,Needs Improvement
+331,22,6.7,64.8,54.6,7.2,71.0,Yes,Needs Improvement
+332,21,3.7,65.9,31.6,8.3,28.7,Yes,Needs Improvement
+333,17,1.2,78.3,24.3,4.7,55.9,Yes,Needs Improvement
+334,24,5.9,64.6,53.0,5.6,63.0,Yes,Needs Improvement
+335,21,5.0,74.3,67.3,7.2,64.3,No,Needs Improvement
+336,21,8.1,88.0,70.0,7.6,67.1,Yes,Needs Improvement
+337,23,1.4,83.8,57.7,7.9,74.9,No,Needs Improvement
+338,20,10.1,69.6,67.1,7.1,61.9,No,Pass
+339,22,7.7,92.5,60.9,7.6,68.0,No,Needs Improvement
+340,20,4.5,75.7,50.0,8.1,61.2,Yes,Needs Improvement
+341,19,3.9,74.7,64.2,6.5,44.7,No,Needs Improvement
+342,23,3.1,46.9,77.2,6.3,62.6,No,Needs Improvement
+343,24,4.7,99.3,50.7,6.8,74.7,Yes,Needs Improvement
+344,20,4.1,51.8,50.7,7.2,80.8,Yes,Needs Improvement
+345,18,5.5,57.7,49.0,6.2,71.1,No,Needs Improvement
+346,19,3.9,47.8,36.0,6.5,84.7,Yes,Needs Improvement
+347,17,7.3,80.2,57.8,7.5,69.1,Yes,Needs Improvement
+348,24,4.8,57.4,75.7,7.2,76.7,Yes,Pass
+349,19,4.0,54.9,67.6,6.8,77.9,Yes,Needs Improvement
+350,23,6.5,49.9,62.5,4.9,58.2,No,Needs Improvement
+351,21,1.3,50.7,66.9,7.0,74.3,Yes,Needs Improvement
+352,21,5.2,77.2,57.7,5.8,46.0,No,Needs Improvement
+353,23,4.6,82.9,35.8,8.2,67.9,No,Needs Improvement
+354,25,1.7,66.9,76.8,6.6,71.8,No,Needs Improvement
+355,21,1.1,71.4,81.1,5.8,79.9,No,Needs Improvement
+356,17,6.5,82.7,54.1,6.9,76.0,No,Needs Improvement
+357,17,6.4,46.0,62.7,8.5,80.1,Yes,Needs Improvement
+358,18,4.8,62.8,61.4,7.8,60.3,No,Needs Improvement
+359,22,7.9,98.5,70.3,7.3,56.1,No,Pass
+360,25,5.4,76.9,90.3,5.4,57.3,No,Pass
+361,24,7.0,59.0,82.4,8.9,66.5,No,Pass
+362,21,5.3,73.7,59.3,6.3,31.3,Yes,Needs Improvement
+363,17,3.9,63.8,73.1,8.1,84.6,Yes,Needs Improvement
+364,23,2.4,74.3,83.8,6.6,62.7,No,Needs Improvement
+365,21,3.3,51.9,71.1,8.0,54.9,Yes,Needs Improvement
+366,22,4.0,52.3,64.9,8.6,19.0,No,Needs Improvement
+367,23,7.2,52.9,71.7,7.8,61.4,Yes,Needs Improvement
+368,19,6.0,96.7,54.5,7.9,58.6,Yes,Needs Improvement
+369,19,5.2,85.3,56.6,6.9,46.8,Yes,Needs Improvement
+370,21,6.2,53.9,49.0,6.5,50.6,Yes,Needs Improvement
+371,22,5.6,55.4,69.6,7.2,61.5,No,Pass
+372,25,5.0,85.2,63.0,6.6,52.0,Yes,Needs Improvement
+373,21,1.5,53.6,52.7,10.0,71.7,No,Needs Improvement
+374,17,6.8,57.9,62.5,5.8,49.3,No,Needs Improvement
+375,20,3.6,98.0,72.0,8.2,64.6,Yes,Pass
+376,21,6.7,59.0,93.7,7.6,82.1,No,Pass
+377,21,6.9,81.4,80.2,7.3,61.4,No,Pass
+378,23,3.2,98.8,30.7,8.8,68.1,No,Needs Improvement
+379,20,6.4,65.6,68.6,7.4,67.0,Yes,Needs Improvement
+380,17,3.8,46.0,86.4,6.2,62.1,No,Pass
+381,21,3.8,58.4,44.9,7.4,60.9,No,Needs Improvement
+382,23,5.0,90.7,73.3,6.8,52.3,Yes,Needs Improvement
+383,22,5.1,92.6,61.5,7.6,64.6,Yes,Needs Improvement
+384,21,4.6,87.3,82.3,8.0,57.2,No,Pass
+385,20,1.8,51.2,71.1,6.0,88.3,Yes,Needs Improvement
+386,18,4.3,88.8,51.7,8.4,75.8,No,Needs Improvement
+387,20,9.1,95.5,62.0,6.7,37.3,Yes,Needs Improvement
+388,19,0.5,78.0,62.9,7.5,38.2,No,Needs Improvement
+389,17,6.2,96.7,63.2,7.7,59.8,No,Pass
+390,24,6.6,90.5,81.8,7.4,55.3,Yes,Needs Improvement
+391,21,1.8,81.7,52.4,6.9,58.9,Yes,Needs Improvement
+392,20,3.6,76.7,80.0,6.4,73.1,No,Pass
+393,24,2.5,64.2,60.5,6.7,67.4,No,Needs Improvement
+394,23,8.2,53.8,68.4,8.9,67.2,No,Needs Improvement
+395,18,6.7,78.3,66.1,6.0,86.6,Yes,Needs Improvement
+396,17,6.8,62.5,64.7,6.1,38.4,Yes,Needs Improvement
+397,20,4.7,92.7,64.8,6.1,63.8,Yes,Needs Improvement
+398,24,7.1,99.6,86.9,7.2,52.2,No,Needs Improvement
+399,18,4.5,86.4,77.6,5.2,86.4,Yes,Needs Improvement
+400,19,7.2,50.0,59.6,5.4,24.4,Yes,Needs Improvement
+401,17,4.2,60.9,88.7,6.7,25.2,No,Needs Improvement
+402,17,3.1,51.0,69.1,5.5,67.2,No,Needs Improvement
+403,19,8.1,80.8,70.4,5.6,81.1,Yes,Pass
+404,21,4.5,87.1,52.4,5.5,75.1,Yes,Needs Improvement
+405,19,2.7,95.9,57.5,6.0,48.4,No,Needs Improvement
+406,17,2.7,69.1,54.7,7.9,87.6,No,Needs Improvement
+407,17,2.7,94.6,66.3,8.1,41.1,Yes,Needs Improvement
+408,24,6.2,93.3,74.6,9.3,84.2,No,Pass
+409,18,4.3,62.4,70.5,9.3,43.3,No,Needs Improvement
+410,19,9.1,92.8,88.8,7.9,56.0,Yes,Pass
+411,18,6.9,65.7,51.7,8.2,72.9,Yes,Needs Improvement
+412,19,5.0,61.3,66.7,7.2,37.1,No,Needs Improvement
+413,23,7.3,80.7,45.8,7.6,87.0,No,Needs Improvement
+414,17,3.5,63.1,51.2,9.3,55.9,Yes,Needs Improvement
+415,24,0.8,79.7,84.0,7.4,64.3,No,Needs Improvement
+416,18,2.5,78.5,58.1,8.4,81.8,No,Needs Improvement
+417,19,4.8,76.0,52.9,5.9,48.5,Yes,Needs Improvement
+418,25,4.1,65.9,33.1,6.2,80.0,No,Needs Improvement
+419,23,6.1,75.2,52.8,7.4,89.9,No,Needs Improvement
+420,20,4.3,77.8,61.9,7.2,50.9,Yes,Needs Improvement
+421,21,6.0,75.0,44.6,6.3,85.3,Yes,Needs Improvement
+422,18,7.5,69.4,61.1,9.9,32.1,Yes,Needs Improvement
+423,24,4.2,45.8,84.1,7.2,68.6,No,Needs Improvement
+424,20,5.6,77.3,54.4,6.5,41.1,No,Needs Improvement
+425,25,1.0,54.3,50.8,7.2,78.0,Yes,Needs Improvement
+426,21,4.3,80.3,48.1,7.0,76.6,No,Needs Improvement
+427,25,2.0,86.8,47.9,7.2,97.3,No,Needs Improvement
+428,20,4.8,72.5,73.0,5.1,86.2,No,Pass
+429,21,5.0,74.8,65.7,8.6,59.2,Yes,Needs Improvement
+430,25,5.0,97.3,79.4,8.6,43.6,Yes,Needs Improvement
+431,24,3.5,91.6,95.3,8.8,71.6,Yes,Pass
+432,19,9.1,95.3,37.5,7.4,61.0,No,Needs Improvement
+433,17,2.0,89.8,70.7,7.8,88.4,Yes,Needs Improvement
+434,19,1.8,51.0,48.2,6.0,25.2,No,Needs Improvement
+435,20,7.8,53.2,76.8,8.0,99.2,Yes,Pass
+436,18,3.1,74.0,60.9,7.3,71.0,Yes,Needs Improvement
+437,17,2.6,58.5,65.4,6.4,48.2,No,Needs Improvement
+438,23,9.1,71.2,45.8,8.0,74.5,No,Needs Improvement
+439,24,6.5,66.7,58.6,8.1,84.1,Yes,Needs Improvement
+440,23,3.3,75.2,66.3,7.1,63.9,Yes,Needs Improvement
+441,21,4.9,86.1,85.3,7.5,32.0,No,Needs Improvement
+442,17,8.4,84.4,53.1,5.8,57.0,Yes,Needs Improvement
+443,23,5.9,73.7,56.7,8.5,79.7,Yes,Needs Improvement
+444,23,7.1,90.2,79.2,5.9,70.4,No,Pass
+445,25,6.1,68.7,52.1,6.2,59.3,Yes,Needs Improvement
+446,19,6.4,94.3,82.1,7.1,84.2,No,Pass
+447,25,4.6,48.9,64.9,8.3,74.6,Yes,Needs Improvement
+448,17,4.5,97.5,69.5,8.3,75.9,Yes,Needs Improvement
+449,17,5.0,81.0,70.5,7.0,55.0,Yes,Needs Improvement
+450,20,6.0,65.9,55.8,7.9,53.4,Yes,Needs Improvement
+451,25,3.9,55.8,70.8,5.0,33.1,Yes,Needs Improvement
+452,22,4.7,71.4,53.4,6.1,57.6,Yes,Needs Improvement
+453,19,3.9,55.7,57.5,6.2,77.9,No,Needs Improvement
+454,17,4.7,54.1,73.4,8.5,58.5,Yes,Needs Improvement
+455,20,2.0,79.0,69.4,7.8,69.6,Yes,Needs Improvement
+456,25,9.7,73.8,63.9,7.2,80.9,No,Needs Improvement
+457,19,3.0,81.9,46.1,7.3,68.3,No,Needs Improvement
+458,25,3.8,96.1,49.9,8.9,70.0,Yes,Needs Improvement
+459,23,2.9,74.3,69.2,6.8,38.9,No,Needs Improvement
+460,20,5.7,77.0,76.0,5.4,56.5,Yes,Needs Improvement
+461,19,4.1,49.9,48.4,8.3,91.4,Yes,Needs Improvement
+462,21,2.6,84.5,52.4,7.2,63.8,No,Needs Improvement
+463,21,5.8,67.0,67.0,8.1,94.2,No,Pass
+464,19,6.1,98.7,66.7,6.9,49.7,Yes,Needs Improvement
+465,25,4.4,90.3,40.6,6.0,66.0,Yes,Needs Improvement
+466,20,3.2,73.7,67.4,7.5,55.5,No,Needs Improvement
+467,21,8.9,51.8,56.0,7.0,72.1,Yes,Needs Improvement
+468,20,5.2,92.3,89.6,7.2,77.2,No,Pass
+469,21,2.0,89.0,68.7,8.9,72.2,Yes,Pass
+470,23,7.3,55.2,71.3,5.7,79.7,No,Pass
+471,25,2.8,61.2,71.7,7.3,61.8,No,Needs Improvement
+472,23,10.0,88.6,46.8,6.0,58.8,No,Needs Improvement
+473,21,4.7,55.2,94.2,3.9,32.1,No,Needs Improvement
+474,23,6.5,95.5,40.7,6.9,72.9,No,Needs Improvement
+475,21,0.5,68.3,76.9,7.0,64.9,Yes,Needs Improvement
+476,19,1.9,49.8,74.3,7.7,60.8,Yes,Needs Improvement
+477,23,7.2,89.9,57.8,6.7,58.8,Yes,Needs Improvement
+478,18,5.1,65.5,75.0,5.2,61.4,No,Needs Improvement
+479,25,8.6,74.0,60.2,6.0,58.0,No,Needs Improvement
+480,17,5.5,51.2,54.9,8.6,53.0,Yes,Needs Improvement
+481,22,4.8,45.1,72.0,6.0,66.1,Yes,Pass
+482,23,7.9,80.1,49.9,8.9,70.2,Yes,Needs Improvement
+483,24,6.5,73.3,61.6,8.3,48.9,No,Needs Improvement
+484,25,4.1,77.6,56.1,6.6,55.2,No,Needs Improvement
+485,18,2.3,88.7,60.0,6.1,58.5,No,Needs Improvement
+486,18,0.5,80.6,71.5,8.3,62.1,No,Needs Improvement
+487,21,3.6,54.6,56.1,6.7,59.8,Yes,Needs Improvement
+488,21,2.1,64.8,62.1,5.1,73.2,No,Needs Improvement
+489,22,9.7,94.8,57.5,7.7,33.9,Yes,Needs Improvement
+490,19,3.2,87.3,86.7,7.5,36.9,Yes,Needs Improvement
+491,24,3.1,75.6,70.1,8.4,65.3,Yes,Needs Improvement
+492,17,1.5,59.1,68.3,7.4,51.8,Yes,Needs Improvement
+493,22,4.0,61.6,75.3,6.3,77.0,No,Needs Improvement
+494,20,3.2,85.3,56.1,8.5,81.9,Yes,Needs Improvement
+495,17,8.0,91.8,77.9,8.6,66.0,No,Pass
+496,23,4.8,81.9,70.2,7.3,43.8,No,Needs Improvement
+497,25,4.5,89.5,41.6,7.1,79.9,No,Needs Improvement
+498,20,4.2,87.2,43.6,5.4,65.4,Yes,Needs Improvement
+499,20,6.1,53.2,56.4,6.3,36.7,No,Needs Improvement
+500,22,3.6,68.3,45.2,7.9,38.2,Yes,Needs Improvement

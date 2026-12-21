@@ -7,14 +7,18 @@ from fastapi import FastAPI
 from fastapi.middleware.cors import CORSMiddleware
 from pydantic import BaseModel, Field
 
-MODEL_PATH = Path(__file__).parent / "Mental_Health_Score.pkl"
+MODEL_PATH = Path(__file__).parent /  "Mental_Health_Score.pkl"
 model = joblib.load(MODEL_PATH)
 
 # Same top-10 list as the notebook (includes the dataset's own "Other").
 TOP_COUNTRIES = ["Other", "India", "USA", "Canada", "Australia", "UK", "Germany", "Turkey", "Mexico", "France"]
 
 app = FastAPI(title="Student Mental Health Score API")
-app.add_middleware(CORSMiddleware, allow_origins=["*"], allow_methods=["*"], allow_headers=["*"])
+app.add_middleware(
+    CORSMiddleware, 
+    allow_origins=["*"], 
+    allow_methods=["*"], 
+    allow_headers=["*"])
 
 
 class StudentData(BaseModel):
@@ -60,3 +64,6 @@ def predict(data: StudentData):
     }])
     prediction = model.predict(row)[0]
     return PredictionResponse(predicted_Mental_Health_Score=round(float(prediction), 2))
+
+    # to run this fastapi run this code in terminal 
+    #.\.venv\Scripts\python.exe -m uvicorn main:app --reload
